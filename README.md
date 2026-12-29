@@ -9,6 +9,7 @@
 ![Location](https://img.shields.io/badge/Location-Guangdong%2C_China-1D4ED8?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-STM32_%7C_MSPM0_%7C_Linux_%7C_PCB_%7C_CAD-334155?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-15803D?style=flat-square)
+[![Email](https://img.shields.io/badge/Email-liuluoqi520%40gmail.com-B91C1C?style=flat-square)](mailto:liuluoqi520@gmail.com)
 
 </div>
 
