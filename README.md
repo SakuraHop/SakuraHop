@@ -52,6 +52,26 @@ I build end-to-end embedded and robotic systems — from schematics, 4-layer PCB
       </ul>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SakuraHop/Cardputer-EMB">Cardputer-EMB</a></h3>
+      <p><b>便携式嵌入式调试终端 · EVT-G4</b></p>
+      <p>把波形显示、PID 调参和 CAN 调试带到车旁。掌机桌面和 VOFA-Pocket 可在电脑上独立演示。</p>
+      <ul>
+        <li><b>Hardware:</b> Radxa ZERO 3W、CH32X035、56 键矩阵，93 × 66 mm 四层双面装配载板</li>
+        <li><b>Software:</b> <a href="https://github.com/SakuraHop/Cardputer-EMB/tree/main/software">掌机桌面与 VOFA-Pocket</a> · <a href="https://github.com/SakuraHop/Cardputer-EMB/tree/main/firmware">v1.2 键盘固件与版本说明</a></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SakuraHop/Cardputer-EMB/tree/main/hardware/cap-rf-sentinel">RF-Sentinel-CAP</a></h3>
+      <p><b>无人机探测卡带 · EVT-B + R5</b></p>
+      <p>为 Cardputer-EMB 设计的射频扩展。主机端解析公开运行识别广播，卡带与主机待实物联调。</p>
+      <ul>
+        <li><b>Hardware:</b> 双 ESP32-C5 与 E80，四层射频板和可拆卸天线仓，完成 45 组供电与控制仿真</li>
+        <li><b>Drone ID:</b> <a href="https://github.com/SakuraHop/Cardputer-EMB/blob/main/software/cardputer-launcher/DRONE_ID.md">OpenDroneID 与 GB 46750 部分字段解析</a>，15 项离线测试通过</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -60,7 +80,6 @@ I build end-to-end embedded and robotic systems — from schematics, 4-layer PCB
 
 | Project | Stage | Architecture & Highlights |
 | :--- | :---: | :--- |
-| **Cardputer-EMB** | `EVT-G4 · PCB Fab` | 基于 **Radxa ZERO 3W**（Embedded Linux）与 **CH32X035** 56 键键盘控制器的便携串口 / CAN 调试终端；93 × 66 mm 四层沉金 PCB、SolidWorks 紧凑风道、Ansys Icepak 散热仿真，配套掌机桌面与 `VOFA-Pocket` 波形 / PID 调参工具。 |
 | **Mini AS/RS** | `Phase 0 · Frozen` | 面向个人焊接工作台的 120 格桌面微型自动化立体元器件库；`CoreXY` + `ESP32-S3` + `3× TMC2209` 静音驱动 + A/B 双工位乒乓 0 秒换料，规划立创扫码入库、BOM 联动与离线 3D 交互预览。 |
 | **Arm Rescue Robot 2026** | `Active Dev` | 新一代竞赛机器人车臂协同架构与精简通信协议迭代。 |
 
